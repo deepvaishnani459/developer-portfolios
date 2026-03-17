@@ -457,6 +457,7 @@ This repo can serve as inspiration for your portfolio!
 - [Debasish Dutta](https://debasishdutta.is-a.dev)
 - [Declan Chidlow](https://vale.rocks/portfolio) [Front-End Developer]
 - [Decoopman Nicolas](https://ncsdecoopman.github.io) [Data & DevOps]
+- [Deep Vaishnani](https://deepvaishnani459.github.io/portfolio/) [Physician - Doctor | AI in Healthcare | Clinical, Translational & Research Innovation | PubMed/Scopus/SCI | AI/ML]
 - [Deepak Chawla](https://deepak-chawla.com)
 - [Deepak Singh](https://deepaksingh.vercel.app)
 - [Delba](https://delba.dev)
